@@ -1,5 +1,6 @@
 ## How do Callouts work?
-Callouts uses the RimWorld RulePackDef system. An example for a possible rule would be    
+Whenever certain things happen in game, Callouts evaluates the appropriate rule packs to come up with a witty remark for your pawns to say.
+To do this, it uses the RimWorld RulePackDef system. An example for a possible rule would be    
 `<li>rule(MILD!=true)->I'll see you in hell[callout_potential_insult]</li>`    
 from the RulePack CM_Callouts_RulePack_Attack_Common.    
     
