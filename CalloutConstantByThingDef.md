@@ -11,14 +11,14 @@ This Constant evaluates to `value` if the defName of the Pawn's ThingDef matches
 
 Example XML Constant:
 ```xml
-<CalloutsExpanded.CalloutConstantByThingDef> <!-- Adds an extra constant that's true or false based on ThingDef of the Pawn calling out -->
+<CM_Callouts.CalloutConstantByThingDef> <!-- Adds an extra constant that's true or false based on ThingDef of the Pawn calling out -->
     <defName>CalloutsExpanded_BigCats</defName>
     <thingDefs>
         <li>Cougar</li>
     </thingDefs>
     <name>COUGAR</name>
     <value>true</value>
-</CalloutsExpanded.CalloutConstantByThingDef>
+</CM_Callouts.CalloutConstantByThingDef>
 ```
 
 Example Patch:
