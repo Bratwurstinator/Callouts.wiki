@@ -11,7 +11,7 @@ This Constant evaluates to `value` if the defName of the Pawn's PawnkindDef matc
 
 Example XML Constant:
 ```xml
-<CalloutsExpanded.CalloutConstantByPawnkindDef>
+<CM_Callouts.CalloutConstantByPawnkindDef>
     <defName>CalloutsExpanded_Pirates</defName> 
     <pawnKindDefs>
         <li>Drifter</li>
@@ -20,7 +20,7 @@ Example XML Constant:
     </pawnKindDefs>
     <name>PIRATE</name>
     <value>true</value>
-</CalloutsExpanded.CalloutConstantByPawnkindDef>
+</CM_Callouts.CalloutConstantByPawnkindDef>
 ```
 
 Example Patch:
