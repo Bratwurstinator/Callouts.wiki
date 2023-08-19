@@ -13,14 +13,14 @@ This Constant evaluates to `value` if the Pawn's specified Need is above the spe
 
 Example XML Constant:
 ```xml
-<CalloutsExpanded.CalloutConstantByNeedDef>
+<CM_Callouts.CalloutConstantByNeedDef>
     <defName>CalloutsExpanded_Unhappy</defName>
     <needDef>Mood</needDef>
     <needLevel>0.5</needLevel>
     <aboveLevel>false</aboveLevel>             
     <name>UNHAPPY</name>
     <value>true</value>
-</CalloutsExpanded.CalloutConstantByNeedDef>
+</CM_Callouts.CalloutConstantByNeedDef>
 ```
 
 Example Patch:
