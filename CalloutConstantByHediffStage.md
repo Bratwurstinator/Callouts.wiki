@@ -16,7 +16,7 @@ This Constant evaluates to `value` if the Pawn has a Hediff with any specified H
 
 Example XML Constant
 ```xml
-<CalloutsExpanded.CalloutConstantByHediffStage>
+<CM_Callouts.CalloutConstantByHediffStage>
     <defName>CalloutsExpanded_ExtremeInfection</defName>
     <hediffsAndStages>
         <li>
@@ -30,7 +30,7 @@ Example XML Constant
     </hediffsAndStages>
     <name>EXTREMEINFECTION</name>
     <value>true</value>
-</CalloutsExpanded.CalloutConstantByHediffStage>
+</CM_Callouts.CalloutConstantByHediffStage>
 ```
 
 Example Patch:
