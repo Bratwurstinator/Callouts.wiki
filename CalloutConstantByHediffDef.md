@@ -11,14 +11,14 @@ This Constant evaluates to `value` if the Pawn has a Hediff with a HediffDef inc
 
 Example XML Constant:
 ```xml
-<CalloutsExpanded.CalloutConstantByHediffDef>
+<CM_Callouts.CalloutConstantByHediffDef>
     <defName>CalloutsExpanded_Mechanites</defName>
     <hediffDefs>
         <li>Scaria</li>
     </hediffDefs>
     <name>SCARIA</name>
     <value>true</value>
-</CalloutsExpanded.CalloutConstantByHediffDef>
+</CM_Callouts.CalloutConstantByHediffDef>
 ```
 
 Example Patch:
